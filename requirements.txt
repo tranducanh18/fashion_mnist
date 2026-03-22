@@ -1,0 +1,10 @@
+ipykernel
+tensorfow
+keras
+matplotlib
+seaborn
+torch
+numpy
+torchaudio
+torchvision
+scikit-learn
